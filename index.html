@@ -3,17 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portal de Notícias - Sustentabilidade</title>
+    <title>EcoNotícias | Inovação e Sustentabilidade</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <div class="logo">EcoNotícias</div>
+    <header class="site-header">
+        <div class="header-container">
+            <span class="logo">Eco<span class="logo-alt">Notícias</span></span>
+        </div>
     </header>
 
-    <main>
+    <main class="main-container">
         <article class="noticia">
             <header class="noticia-header">
+                <span class="categoria">Inovação</span>
                 <h1>Cientistas criam nova embalagem ecológica feita de algas que se dissolve na água</h1>
                 <p class="lead">A inovação promete substituir o plástico descartável em supermercados e reduzir a poluição nos oceanos globais.</p>
             </header>
@@ -34,13 +37,18 @@
             </div>
         </article>
 
-        <aside class="publicidade">
-            <button id="btn-fechar-pub">Fechar Anúncio</button>
-            <img src="img/publicidade.jpg" alt="Publicidade" class="img-pub">
+        <aside class="publicidade" id="bloco-publicidade">
+            <div class="pub-header">
+                <span>Publicidade</span>
+                <button id="btn-fechar-pub" title="Fechar anúncio">&times;</button>
+            </div>
+            <div class="pub-conteudo">
+                <img src="img/publicidade.jpg" alt="Anúncio" class="img-pub">
+            </div>
         </aside>
     </main>
 
-    <footer>
+    <footer class="site-footer">
         <p>&copy; 2026 EcoNotícias. Todos os direitos reservados.</p>
     </footer>
 
